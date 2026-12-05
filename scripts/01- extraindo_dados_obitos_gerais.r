@@ -9,8 +9,18 @@ library(tidyverse)
 
 
 
-# Selecionando os municipios dos Yanomamis 
+# Selecionando os municipios dos Yanomamis (os codigos são do IBGE )
 municipios <- c("140005", "140002", "140020", "140028", "140030", "130040", "130360", "130380") 
+
+#Tradução dos codigos 
+#"140005", # Alto Alegre - RR
+#"140002", # Amajari - RR
+  #"140020", # Caracaraí - RR
+  #"140028", # Iracema - RR
+  #"140030", # Mucajaí - RR
+  #"130040", # Barcelos - AM
+  #"130360", # Santa Isabel do Rio Negro - AM
+  #"130380"  # São Gabriel da Cachoeira - AM
 
 
 # baixand os dados de 1996 até 2025
