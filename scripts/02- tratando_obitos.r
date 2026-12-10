@@ -77,3 +77,5 @@ write.csv(
   df1,
   here('data', 'processed', 'obitos_tratados.csv'),row.names = FALSE)
 
+#exportando rds 
+saveRDS(df1, "data/processed/obitos_tratados.rds")

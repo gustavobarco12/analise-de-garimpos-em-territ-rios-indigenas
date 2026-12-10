@@ -75,3 +75,4 @@ df_limpo <- df_limpo |>
     tipo_mineracao = 'class_level_1') 
 
 write.csv(df_limpo, 'mineracao_yanomami.csv' )
+saveRDS(df_limpo, "data/processed/mineracao_yanomami.rds")
